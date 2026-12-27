@@ -88,7 +88,7 @@ const Navbar = () => {
                                             {
                                                 DropdownLinks.map((data, index) => {
                                                     return (
-                                                        <li>
+                                                        <li key={index}>
                                                             <a href={data.link}
                                                                 className='text-gray-500 hover:text-black dark:hover:text-white duration-200 inline-block w-full p-2 hover:bg-primary/20 rounded-md font-semibold'>
                                                                 {data.name}

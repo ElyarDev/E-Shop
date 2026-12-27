@@ -24,3 +24,9 @@
         @apply w-0 group-hover:w-75 transition-all duration-300 rounded-full group-hover:border group-hover:border-gray-500 px-3 py-1 focus:outline-none focus:border dark:border-gray-800 dark:bg-gray-900 group-hover:dark:bg-gray-800;
     }
 }
+
+@layer utilities {
+    .hero-bg-color {
+        @apply bg-linear-to-r from-gray-300/80 to-gray-100 dark:from-gray-900 dark:to-gray-800 dark:text-white;
+    }
+}
